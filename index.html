@@ -3,6 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="only light">
 <title>AI Cinematography & Commercial Production · iSchool Roadmap</title>
 <style>
 /* VOICE: confident, youthful, iSchool — a course catalogue that feels like a launch.
@@ -14,7 +15,7 @@
 @font-face{font-family:"Somar Rounded";font-weight:500;src:url(assets/SomarRounded-Medium.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Somar Rounded";font-weight:600;src:url(assets/SomarRounded-SemiBold.ttf) format("truetype");font-display:swap}
 @font-face{font-family:"Somar Rounded";font-weight:700;src:url(assets/SomarRounded-Bold.ttf) format("truetype");font-display:swap}
-:root{color-scheme:light dark;--blue:#056FEC;--deep:#043FAD;--sky:#05ACFF;--orange:#FF7F1C;--yellow:#FFD700;--navy:#1F2A55;
+:root{color-scheme:only light;--blue:#056FEC;--deep:#043FAD;--sky:#05ACFF;--orange:#FF7F1C;--yellow:#FFD700;--navy:#1F2A55;
 --bg:light-dark(#FFFFFF,#0E1838);--alt:light-dark(#F7FAFF,#131F45);--card:light-dark(#FFFFFF,#1A2752);--ink:light-dark(#1F2A55,#EEF4FF);--mute:light-dark(#597587,#A9BDD6);--line:light-dark(#E6EDF1,#2A3A6B);--chip:light-dark(#EAF3FF,#22336A)}
 :root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
 *{box-sizing:border-box;min-width:0}
@@ -980,7 +981,7 @@ function course(k){
 
  <section class="band"><div class="wrap"><div class="sh"><h2>${lang==="ar"?"أدوات الكورس":"The toolkit"}</h2><p>${lang==="ar"?"الأدوات الأساسية التي يتقنها الطالب خلال الكورس.":"The core tools students master across the course."}</p></div><div class="tools">${tools}</div></div></section>
 
- <section class="band alt"><div class="wrap"><div class="sh"><h2>${lang==="ar"?"طريقة التعلم: 20 / 60 / 20":"The method: 20 / 60 / 20"}</h2><p>${t("mp")}</p></div>
+ <section class="band alt"><div class="wrap"><div class="sh"><h2>${lang==="ar"?"طريقة التعلم: 20 / 60 / 20":"The method: 20 / 60 / 20"}</h2><p>${L(P1("mp"))}</p></div>
   <div class="mbar"><div class="mseg m1"><b>20%</b><span>${m[0]}</span></div><div class="mseg m2"><b>60%</b><span>${m[1]}</span></div><div class="mseg m3"><b>20%</b><span>${m[2]}</span></div></div></div></section>
 
  <section class="band"><div class="wrap"><div class="sh"><h2>${lang==="ar"?"ما سيفهمه الطالب جيدًا":"What students come to understand"}</h2></div><div class="concepts">${conc}</div></div></section>
